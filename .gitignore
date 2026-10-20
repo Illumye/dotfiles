@@ -1,0 +1,5 @@
+.env
+*.env
+rclone.conf
+apps.json
+*_history

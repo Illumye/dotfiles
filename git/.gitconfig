@@ -1,0 +1,15 @@
+[core]
+	editor = code
+[web]
+	browser = firefox
+[alias]
+	undo = reset --soft HEAD^
+[user]
+	name = Illumye
+	email = 41591815+Illumye@users.noreply.github.com
+[includeIf "gitdir:~/Dev/repos/github/"]
+	path = ~/.gitconfig-github
+[includeIf "gitdir:~/Dev/repos/gitlab/"]
+	path = ~/.gitconfig-gitlab
+[init]
+	defaultBranch = main
