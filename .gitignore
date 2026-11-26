@@ -3,3 +3,11 @@
 rclone.conf
 apps.json
 *_history
+
+# Working files the tools write themselves
+*.log
+config/.config/micro/buffers/
+
+# Kept on this machine only: SSH hosts and usernames, university identity
+ssh/
+git/.gitconfig-gitlab
