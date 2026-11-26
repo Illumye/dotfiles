@@ -149,3 +149,7 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+ 
+alias crc='tmux -L claude attach -t rc'
+alias crc-restart='systemctl --user restart claude-rc'
+alias crc-logs='journalctl --user -u claude-rc -f'
